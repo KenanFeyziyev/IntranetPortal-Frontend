@@ -1,73 +1,106 @@
-# React + TypeScript + Vite
+# 🎨 Intranet Portal Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-18-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Vite](https://img.shields.io/badge/Vite-FastBuild-yellow)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
-Currently, two official plugins are available:
+Modern and responsive **React + TypeScript** frontend application for the Intranet Portal system.
+It provides a clean and user-friendly interface for managing employees, departments, attendance, and work permits.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This frontend is built to work seamlessly with the backend API and focuses on delivering a smooth user experience with a structured and scalable architecture.
 
-## Expanding the ESLint configuration
+👉 Backend API:
+https://github.com/KenanFeyziyev/IntranetPortal
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* 📊 Dashboard with real-time statistics
+* 👨‍💼 Employee management UI
+* 🏢 Department & Position management UI
+* ⏰ Attendance tracking (check-in system)
+* 📄 Work permit management interface
+* 🔐 Authentication & protected routes
+* 🎯 Role-based UI rendering (Admin/User)
+* 📱 Responsive design
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## 🏗️ Architecture
+
+* Component-based architecture
+* Page-based routing structure
+* Custom hooks for logic separation
+* API service layer (centralized API calls)
+* Context API for state management
+* Reusable UI components
+
+---
+
+## 🛠️ Technologies
+
+* **React**
+* **TypeScript**
+* **Vite**
+* **React Router**
+* **Context API**
+* **Axios / Fetch API**
+* **Lucide Icons**
+
+---
+
+## 🔐 Authentication
+
+* Token-based authentication (JWT)
+* Protected routes
+* User role handling (Admin / User)
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+ ├── api/           # API calls
+ ├── assets/        # Static files
+ ├── components/    # Reusable components
+ ├── context/       # Global state
+ ├── hooks/         # Custom hooks
+ ├── layouts/       # Layout components
+ ├── pages/         # Application pages
+ ├── routes/        # Route definitions
+ ├── types/         # TypeScript types
+ └── utils/         # Helper functions
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚙️ Setup & Run
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/KenanFeyziyev/IntranetPortal-Frontend.git
+cd IntranetPortal-Frontend
+npm install
+npm run dev
 ```
+
+---
+
+## 🌐 Application URL
+
+```
+http://localhost:5173
+```
+
+---
+
+## 👨‍💻 Author
+
+**Kenan Feyziyev**
+Frontend & Backend Developer (React / Spring Boot)
